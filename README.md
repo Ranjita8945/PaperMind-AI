@@ -2,6 +2,13 @@
 
 An AI-powered research assistant that allows users to upload research papers and ask questions about their contents using Retrieval-Augmented Generation (RAG).
 
+## 🚀 Live Demo
+
+**Try PaperMind AI:** [Open Live Application](YOUR_DEPLOYED_FRONTEND_URL)
+
+Explore the application by uploading a research paper and asking questions about its content.
+
+
 ## Features
 
 - Upload and manage PDF research papers.
