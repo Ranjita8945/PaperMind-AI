@@ -1,0 +1,8 @@
+[
+    {
+        "chunk_id": 1,
+        "document_name": "attention.pdf",
+        "page_number": 1,
+        "chunk_text": "Self-attention is a mechanism that allows models to weigh different parts of input differently."
+    }
+]

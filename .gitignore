@@ -1,0 +1,35 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+myenv/
+
+# Python cache and testing
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Local history and editor files
+.history-memo/
+.vscode/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded PDFs and generated indexes
+data/*
+!data/evaluation_questions.json
+
+# System files
+.DS_Store
+Thumbs.db
